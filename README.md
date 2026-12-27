@@ -1,5 +1,11 @@
 # 🤖 HeyBudi: The Democratized AI Framework for NYP Students
 
+<div align="center">
+
+[![Open the HeyBudi website](https://img.shields.io/badge/🌐_OPEN_THE_HEYBUDI_WEBSITE-CLICK_HERE!-456391?style=for-the-badge)](https://jailhouse8317.github.io/heybudi/)
+
+</div>
+
 [![Target Audience](https://img.shields.io/badge/Audience-NYP%20Students-blue)](https://www.nyp.edu.sg)
 [![Framework Status](https://img.shields.io/badge/FYPJ-12%20%20Weeks-orange)](#)
 
