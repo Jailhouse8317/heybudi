@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Open the HeyBudi website](https://img.shields.io/badge/🌐_OPEN_THE_HEYBUDI_WEBSITE-CLICK_HERE!-456391?style=for-the-badge)](https://jailhouse8317.github.io/heybudi/)
+<a href="https://jailhouse8317.github.io/heybudi/"><img src="https://img.shields.io/badge/🌐_OPEN_THE_HEYBUDI_WEBSITE-CLICK_HERE!-456391?style=for-the-badge" alt="Open the HeyBudi website" width="640"></a>
 
 </div>
 
